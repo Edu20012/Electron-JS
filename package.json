@@ -1,0 +1,37 @@
+{
+  "name": "electron-primer-app",
+  "version": "0.1.0",
+  "description": "Primera aplicación Electron siguiendo tutorial oficial.",
+  "productName": "Electron Primer App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "dev": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "publish": "electron-forge publish"
+  },
+  "author": "Estudiante",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "@electron-forge/cli": "^7.6.0",
+    "@electron-forge/maker-deb": "^7.6.0",
+    "@electron-forge/maker-rpm": "^7.6.0",
+    "@electron-forge/maker-squirrel": "^7.6.0",
+    "@electron-forge/maker-zip": "^7.6.0"
+  },
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "asar": true
+      },
+      "makers": [
+        { "name": "@electron-forge/maker-squirrel", "config": { "authors": "Estudiante" } },
+        { "name": "@electron-forge/maker-zip", "platforms": ["darwin"] },
+        { "name": "@electron-forge/maker-deb", "config": {} },
+        { "name": "@electron-forge/maker-rpm", "config": {} }
+      ]
+    }
+  }
+}
